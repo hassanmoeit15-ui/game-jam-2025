@@ -1,0 +1,21 @@
+[gd_scene load_steps=3 format=3 uid="uid://brj5p0e402yyt"]
+
+[ext_resource type="Texture2D" uid="uid://4vyhvv44uh0e" path="res://Assets/Sprites/topdown_player.png" id="1_6cd4h"]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_7dd06"]
+radius = 4.0
+
+[node name="Player" type="CharacterBody2D"]
+
+[node name="Sprite2D" type="Sprite2D" parent="."]
+position = Vector2(0, -8)
+texture = ExtResource("1_6cd4h")
+region_enabled = true
+region_rect = Rect2(0, 0, 16, 16)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="."]
+position = Vector2(0, -4)
+shape = SubResource("CircleShape2D_7dd06")
+
+[node name="Camera2D" type="Camera2D" parent="."]
+zoom = Vector2(4, 4)
