@@ -1,21 +1,46 @@
-[gd_scene load_steps=3 format=3 uid="uid://brj5p0e402yyt"]
+[gd_scene load_steps=6 format=3 uid="uid://brj5p0e402yyt"]
 
-[ext_resource type="Texture2D" uid="uid://4vyhvv44uh0e" path="res://Assets/Sprites/topdown_player.png" id="1_6cd4h"]
+[ext_resource type="Script" uid="uid://ckvocryny4u2y" path="res://Assets/Script/player.gd" id="1_7dd06"]
+[ext_resource type="Texture2D" uid="uid://vg3pyel4nk3d" path="res://Assets/Sprites/Health.png" id="3_t1xgp"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_23lac"]
+atlas = ExtResource("3_t1xgp")
+region = Rect2(0, 0, 21, 21)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_w3t24"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_23lac")
+}],
+"loop": true,
+"name": &"new_animation",
+"speed": 5.0
+}]
 
 [sub_resource type="CircleShape2D" id="CircleShape2D_7dd06"]
-radius = 4.0
+radius = 3.0
 
 [node name="Player" type="CharacterBody2D"]
+script = ExtResource("1_7dd06")
 
-[node name="Sprite2D" type="Sprite2D" parent="."]
-position = Vector2(0, -8)
-texture = ExtResource("1_6cd4h")
-region_enabled = true
-region_rect = Rect2(0, 0, 16, 16)
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="."]
+position = Vector2(0, -0.5)
+scale = Vector2(0.285714, 0.238095)
+sprite_frames = SubResource("SpriteFrames_w3t24")
+animation = &"new_animation"
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="."]
-position = Vector2(0, -4)
+position = Vector2(0, -1)
 shape = SubResource("CircleShape2D_7dd06")
 
 [node name="Camera2D" type="Camera2D" parent="."]
 zoom = Vector2(4, 4)
+limit_smoothed = true
+
+[node name="Health" type="Sprite2D" parent="Camera2D"]
+position = Vector2(-6, -8)
+scale = Vector2(0.238095, 0.190476)
+texture = ExtResource("3_t1xgp")
+centered = false
+vframes = 4
