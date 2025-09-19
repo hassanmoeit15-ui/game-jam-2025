@@ -1,17 +1,17 @@
 ea4bc82a6ad023ab7ee23ee620429895
-::res://::1758231330
+::res://::1758280501
 ::res://Assets/::1758223089
-::res://Assets/Scenes/::1758227410
-area_1.tscn::PackedScene::6328047099628004737::1758227410::0::1::::<><><>0<>0<><>::uid://dixvrdsc1xl6p::::res://Assets/Sprites/TileSet_v1.0.png<>uid://brj5p0e402yyt::::res://Assets/Scenes/player.tscn<>uid://pav5xbn3teg7::::res://Assets/Sprites/outer_space_pixel_art.png<>uid://dkoi1qwr1jyvl::::res://Assets/Script/outer_space_pixel_art.gd<>uid://d3efljg838kqp::::res://Assets/Sprites/part-0002.png<>uid://u5wvbmfvrah7::::res://Assets/Script/itemspawner.gd<>uid://bcjyxua1tok8v::::res://Assets/Scenes/health.tscn
-health.tscn::PackedScene::2546877103516188799::1758227393::0::1::::<><><>0<>0<><>::uid://idp6o3rvnrqi::::res://Assets/Sprites/Icon1.png
-main_menu.tscn::PackedScene::7551758265642542422::1758227392::0::1::::<><><>0<>0<><>::uid://pav5xbn3teg7::::res://Assets/Sprites/outer_space_pixel_art.png<>uid://cmai0fxmj1rkf::::res://Assets/Script/main_menu.gd<>uid://d0gss8s81i5er::::res://Assets/Sprites/GrapeSoda.ttf
-player.tscn::PackedScene::3600060042632853675::1758227393::0::1::::<><><>0<>0<><>::uid://ckvocryny4u2y::::res://Assets/Script/player.gd<>uid://vg3pyel4nk3d::::res://Assets/Sprites/Health.png
+::res://Assets/Scenes/::1758231409
+area_1.tscn::PackedScene::6328047099628004737::1758231409::0::1::::<><><>0<>0<><>::uid://dixvrdsc1xl6p::::res://Assets/Sprites/TileSet_v1.0.png<>uid://brj5p0e402yyt::::res://Assets/Scenes/player.tscn<>uid://pav5xbn3teg7::::res://Assets/Sprites/outer_space_pixel_art.png<>uid://dkoi1qwr1jyvl::::res://Assets/Script/outer_space_pixel_art.gd<>uid://d3efljg838kqp::::res://Assets/Sprites/part-0002.png<>uid://u5wvbmfvrah7::::res://Assets/Script/itemspawner.gd<>uid://bcjyxua1tok8v::::res://Assets/Scenes/health.tscn
+health.tscn::PackedScene::2546877103516188799::1758231409::0::1::::<><><>0<>0<><>::uid://idp6o3rvnrqi::::res://Assets/Sprites/Icon1.png
+main_menu.tscn::PackedScene::7551758265642542422::1758231408::0::1::::<><><>0<>0<><>::uid://pav5xbn3teg7::::res://Assets/Sprites/outer_space_pixel_art.png<>uid://cmai0fxmj1rkf::::res://Assets/Script/main_menu.gd<>uid://d0gss8s81i5er::::res://Assets/Sprites/GrapeSoda.ttf
+player.tscn::PackedScene::3600060042632853675::1758231409::0::1::::<><><>0<>0<><>::uid://ckvocryny4u2y::::res://Assets/Script/player.gd<>uid://vg3pyel4nk3d::::res://Assets/Sprites/Health.png
 ::res://Assets/Script/::1758227393
 inventory.gd::GDScript/GDScript::7446863745756075404::1758197011::0::1::::<>Panel<><>0<>0<><>::
-itemspawner.gd::GDScript::1467081552212217734::1758227393::0::1::::<>Node2D<><>0<>0<><>::
+itemspawner.gd::GDScript/GDScript::1467081552212217734::1758227393::0::1::::<>Node2D<><>0<>0<><>::
 main_menu.gd::GDScript/GDScript::5615638170537891133::1758188707::0::1::::<>Control<><>0<>0<><>::
 outer_space_pixel_art.gd::GDScript/GDScript::7890584817766951485::1758197497::0::1::::<>Sprite2D<><>0<>0<><>::
-player.gd::GDScript::5518936276684476422::1758224163::0::1::::<>CharacterBody2D<><>0<>0<><>::
+player.gd::GDScript/GDScript::5518936276684476422::1758224163::0::1::::<>CharacterBody2D<><>0<>0<><>::
 progress_bar.gd::GDScript/GDScript::5410285348421062937::1758189638::0::1::::<>ProgressBar<><>0<>0<><>::
 ::res://Assets/Sprites/::1758223128
 ChatGPT Image 18 سبتمبر 2025، 03_50_36 م.png::CompressedTexture2D/CompressedTexture2D::440794933266533754::1758199847::1758199849::1::::<><><>0<>0<>6a301612cf07042abff88d497dd765f8<>res://.godot/imported/ChatGPT Image 18 سبتمبر 2025، 03_50_36 م.png-98f20416301ac79b196006cb82963de8.ctex::
