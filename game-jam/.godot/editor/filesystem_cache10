@@ -1,11 +1,11 @@
 ea4bc82a6ad023ab7ee23ee620429895
-::res://::1758280501
+::res://::1758284022
 ::res://Assets/::1758223089
 ::res://Assets/Scenes/::1758231409
-area_1.tscn::PackedScene::6328047099628004737::1758231409::0::1::::<><><>0<>0<><>::uid://dixvrdsc1xl6p::::res://Assets/Sprites/TileSet_v1.0.png<>uid://brj5p0e402yyt::::res://Assets/Scenes/player.tscn<>uid://pav5xbn3teg7::::res://Assets/Sprites/outer_space_pixel_art.png<>uid://dkoi1qwr1jyvl::::res://Assets/Script/outer_space_pixel_art.gd<>uid://d3efljg838kqp::::res://Assets/Sprites/part-0002.png<>uid://u5wvbmfvrah7::::res://Assets/Script/itemspawner.gd<>uid://bcjyxua1tok8v::::res://Assets/Scenes/health.tscn
-health.tscn::PackedScene::2546877103516188799::1758231409::0::1::::<><><>0<>0<><>::uid://idp6o3rvnrqi::::res://Assets/Sprites/Icon1.png
-main_menu.tscn::PackedScene::7551758265642542422::1758231408::0::1::::<><><>0<>0<><>::uid://pav5xbn3teg7::::res://Assets/Sprites/outer_space_pixel_art.png<>uid://cmai0fxmj1rkf::::res://Assets/Script/main_menu.gd<>uid://d0gss8s81i5er::::res://Assets/Sprites/GrapeSoda.ttf
-player.tscn::PackedScene::3600060042632853675::1758231409::0::1::::<><><>0<>0<><>::uid://ckvocryny4u2y::::res://Assets/Script/player.gd<>uid://vg3pyel4nk3d::::res://Assets/Sprites/Health.png
+area_1.tscn::PackedScene/PackedScene::6328047099628004737::1758231409::0::1::::<><><>0<>0<><>::uid://dixvrdsc1xl6p::::res://Assets/Sprites/TileSet_v1.0.png<>uid://brj5p0e402yyt::::res://Assets/Scenes/player.tscn<>uid://pav5xbn3teg7::::res://Assets/Sprites/outer_space_pixel_art.png<>uid://dkoi1qwr1jyvl::::res://Assets/Script/outer_space_pixel_art.gd<>uid://d3efljg838kqp::::res://Assets/Sprites/part-0002.png<>uid://u5wvbmfvrah7::::res://Assets/Script/itemspawner.gd<>uid://bcjyxua1tok8v::::res://Assets/Scenes/health.tscn
+health.tscn::PackedScene/PackedScene::2546877103516188799::1758231409::0::1::::<><><>0<>0<><>::uid://idp6o3rvnrqi::::res://Assets/Sprites/Icon1.png
+main_menu.tscn::PackedScene/PackedScene::7551758265642542422::1758231408::0::1::::<><><>0<>0<><>::uid://pav5xbn3teg7::::res://Assets/Sprites/outer_space_pixel_art.png<>uid://cmai0fxmj1rkf::::res://Assets/Script/main_menu.gd<>uid://d0gss8s81i5er::::res://Assets/Sprites/GrapeSoda.ttf
+player.tscn::PackedScene/PackedScene::3600060042632853675::1758231409::0::1::::<><><>0<>0<><>::uid://ckvocryny4u2y::::res://Assets/Script/player.gd<>uid://vg3pyel4nk3d::::res://Assets/Sprites/Health.png
 ::res://Assets/Script/::1758227393
 inventory.gd::GDScript/GDScript::7446863745756075404::1758197011::0::1::::<>Panel<><>0<>0<><>::
 itemspawner.gd::GDScript/GDScript::1467081552212217734::1758227393::0::1::::<>Node2D<><>0<>0<><>::
