@@ -1,0 +1,36 @@
+[gd_scene load_steps=4 format=3 uid="uid://cb57uwir74ydg"]
+
+[ext_resource type="Script" uid="uid://cjc1uyjn5a08t" path="res://Assets/Script/progress_bar.gd" id="1_mvg81"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_yeowd"]
+bg_color = Color(0, 0.443199, 0.687876, 1)
+corner_radius_top_left = 16
+corner_radius_top_right = 16
+corner_radius_bottom_right = 16
+corner_radius_bottom_left = 16
+expand_margin_right = 3.0
+shadow_size = 5
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_dddf5"]
+bg_color = Color(0, 0.632261, 0.96979, 1)
+corner_radius_top_left = 16
+corner_radius_top_right = 16
+corner_radius_bottom_right = 16
+corner_radius_bottom_left = 16
+expand_margin_right = 3.0
+shadow_size = 5
+
+[node name="stamina_updated" type="CanvasLayer"]
+
+[node name="stamina" type="ProgressBar" parent="."]
+texture_filter = 1
+offset_right = 350.0
+offset_bottom = 23.0
+size_flags_horizontal = 8
+size_flags_vertical = 4
+theme_override_styles/background = SubResource("StyleBoxFlat_yeowd")
+theme_override_styles/fill = SubResource("StyleBoxFlat_dddf5")
+show_percentage = false
+script = ExtResource("1_mvg81")
+
+[connection signal="value_changed" from="stamina" to="stamina" method="_on_value_changed"]

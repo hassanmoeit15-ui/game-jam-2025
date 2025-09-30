@@ -1,0 +1,77 @@
+[gd_scene load_steps=6 format=3 uid="uid://c8n7s2wdjqy2v"]
+
+[ext_resource type="Script" uid="uid://cyxpkfef8xp4g" path="res://Assets/Script/restart_menu.gd" id="1_vfnje"]
+[ext_resource type="Texture2D" uid="uid://dk5wkrwck2dfl" path="res://Assets/Sprites/space background.png" id="2_hts7g"]
+[ext_resource type="FontFile" uid="uid://d0gss8s81i5er" path="res://Assets/Sprites/GrapeSoda.ttf" id="3_gv3wp"]
+
+[sub_resource type="Theme" id="Theme_unhnm"]
+default_font_size = 50
+
+[sub_resource type="LabelSettings" id="LabelSettings_ifdfu"]
+font_size = 111
+font_color = Color(0.877616, 0.877616, 0.877616, 1)
+outline_size = 20
+outline_color = Color(0, 0, 0, 1)
+
+[node name="restart menu" type="Node2D"]
+script = ExtResource("1_vfnje")
+
+[node name="SpaceBackground" type="Sprite2D" parent="."]
+position = Vector2(558.5, 328)
+scale = Vector2(1.98906, 2.03889)
+texture = ExtResource("2_hts7g")
+
+[node name="Button2" type="Button" parent="."]
+anchors_preset = -1
+anchor_left = 28.125
+anchor_top = 48.5
+anchor_right = 28.125
+anchor_bottom = 48.5
+offset_left = 72.0
+offset_top = 359.0
+offset_right = 296.0
+offset_bottom = 439.0
+theme = SubResource("Theme_unhnm")
+theme_override_colors/font_outline_color = Color(0, 0, 0, 1)
+theme_override_fonts/font = ExtResource("3_gv3wp")
+theme_override_font_sizes/font_size = 72
+text = "restart"
+flat = true
+
+[node name="Button3" type="Button" parent="."]
+offset_left = 410.0
+offset_top = 359.0
+offset_right = 742.0
+offset_bottom = 439.0
+theme = SubResource("Theme_unhnm")
+theme_override_fonts/font = ExtResource("3_gv3wp")
+theme_override_font_sizes/font_size = 72
+text = "start menu"
+flat = true
+
+[node name="Button4" type="Button" parent="."]
+offset_left = 838.0
+offset_top = 351.0
+offset_right = 1036.0
+offset_bottom = 414.0
+theme = SubResource("Theme_unhnm")
+theme_override_fonts/font = ExtResource("3_gv3wp")
+theme_override_font_sizes/font_size = 72
+text = "end game"
+flat = true
+
+[node name="Label" type="Label" parent="."]
+offset_left = 6.0
+offset_top = 69.0
+offset_right = 1153.0
+offset_bottom = 260.0
+theme_override_colors/font_outline_color = Color(0, 0, 0, 1)
+theme_override_fonts/font = ExtResource("3_gv3wp")
+text = "Game menu"
+label_settings = SubResource("LabelSettings_ifdfu")
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[connection signal="pressed" from="Button2" to="." method="_on_button_2_pressed"]
+[connection signal="pressed" from="Button3" to="." method="_on_button_3_pressed"]
+[connection signal="pressed" from="Button4" to="." method="_on_button_4_pressed"]

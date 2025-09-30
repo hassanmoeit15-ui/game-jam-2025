@@ -1,0 +1,139 @@
+[gd_scene load_steps=20 format=3 uid="uid://0ntyirsrmshq"]
+
+[ext_resource type="Script" uid="uid://qaavim08f06w" path="res://Assets/Script/zombie.gd" id="1_8k7ps"]
+[ext_resource type="Texture2D" uid="uid://cab8ft43qfhvn" path="res://Assets/Sprites/topdown_player.png" id="1_ucjt4"]
+[ext_resource type="Texture2D" uid="uid://gjr3fluukgas" path="res://Assets/Sprites/ChatGPT Image 18 سبتمبر 2025، 03_50_36 م.png" id="3_8qtop"]
+[ext_resource type="Script" uid="uid://d3xi48mu62ek3" path="res://Assets/Script/enemy_area.gd" id="3_mpg83"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_8k7ps"]
+atlas = ExtResource("1_ucjt4")
+region = Rect2(0, 0, 16, 16)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_8qtop"]
+atlas = ExtResource("1_ucjt4")
+region = Rect2(16, 0, 16, 16)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_mpg83"]
+atlas = ExtResource("1_ucjt4")
+region = Rect2(32, 0, 16, 16)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_dik3e"]
+atlas = ExtResource("1_ucjt4")
+region = Rect2(48, 0, 16, 16)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_uc1gs"]
+atlas = ExtResource("1_ucjt4")
+region = Rect2(0, 32, 16, 16)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_ual6i"]
+atlas = ExtResource("1_ucjt4")
+region = Rect2(16, 32, 16, 16)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_jiu57"]
+atlas = ExtResource("1_ucjt4")
+region = Rect2(32, 32, 16, 16)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_ulrd4"]
+atlas = ExtResource("1_ucjt4")
+region = Rect2(48, 32, 16, 16)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_nxu33"]
+atlas = ExtResource("1_ucjt4")
+region = Rect2(0, 16, 16, 16)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_t04fm"]
+atlas = ExtResource("1_ucjt4")
+region = Rect2(16, 16, 16, 16)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_j6vte"]
+atlas = ExtResource("1_ucjt4")
+region = Rect2(32, 16, 16, 16)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_y5dm4"]
+atlas = ExtResource("1_ucjt4")
+region = Rect2(48, 16, 16, 16)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_760po"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_8k7ps")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_8qtop")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_mpg83")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_dik3e")
+}],
+"loop": true,
+"name": &"down",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_uc1gs")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_ual6i")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_jiu57")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_ulrd4")
+}],
+"loop": true,
+"name": &"left",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_nxu33")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_t04fm")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_j6vte")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_y5dm4")
+}],
+"loop": true,
+"name": &"top",
+"speed": 5.0
+}]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_6o8f2"]
+size = Vector2(11, 16)
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_phij0"]
+radius = 9.52336
+
+[node name="zombie" type="CharacterBody2D" groups=["zombie"]]
+scale = Vector2(1.5, 1.5)
+script = ExtResource("1_8k7ps")
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="."]
+sprite_frames = SubResource("SpriteFrames_760po")
+animation = &"top"
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="."]
+shape = SubResource("RectangleShape2D_6o8f2")
+
+[node name="Area2D" type="Area2D" parent="."]
+script = ExtResource("3_mpg83")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Area2D"]
+position = Vector2(0.5, 0)
+shape = SubResource("CircleShape2D_phij0")
+
+[node name="PointLight2D" type="PointLight2D" parent="."]
+energy = 0.1
+texture = ExtResource("3_8qtop")
+texture_scale = 0.05
+
+[connection signal="body_entered" from="Area2D" to="Area2D" method="_on_player_body_entered"]

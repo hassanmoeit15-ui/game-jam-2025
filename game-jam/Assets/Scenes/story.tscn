@@ -1,0 +1,202 @@
+[gd_scene load_steps=8 format=3 uid="uid://cwo8y2yqrqjtj"]
+
+[ext_resource type="Script" uid="uid://c6xkxmntg64y2" path="res://Assets/Script/story.gd" id="1_oxitl"]
+[ext_resource type="Texture2D" uid="uid://dk5wkrwck2dfl" path="res://Assets/Sprites/space background.png" id="1_w5517"]
+[ext_resource type="FontFile" uid="uid://d0gss8s81i5er" path="res://Assets/Sprites/GrapeSoda.ttf" id="2_oxitl"]
+[ext_resource type="Texture2D" uid="uid://dcdhqxnccuehe" path="res://Assets/Sprites/2D Pickups v6.2 spritesheet.png" id="4_ufeqi"]
+[ext_resource type="Texture2D" uid="uid://j2oligpl0ein" path="res://Assets/Sprites/Icon5.png" id="5_116r5"]
+[ext_resource type="Texture2D" uid="uid://d3efljg838kqp" path="res://Assets/Sprites/part-0002.png" id="6_bv78h"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_626nu"]
+draw_center = false
+
+[node name="story" type="Control"]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_oxitl")
+
+[node name="SpaceBackground" type="Sprite2D" parent="."]
+position = Vector2(572, 326)
+scale = Vector2(1.89687, 2)
+texture = ExtResource("1_w5517")
+
+[node name="Label" type="Label" parent="."]
+visible = false
+layout_mode = 1
+anchors_preset = -1
+anchor_left = -0.024
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = -0.351999
+offset_top = -2.0
+offset_right = 44.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_fonts/font = ExtResource("2_oxitl")
+theme_override_font_sizes/font_size = 50
+theme_override_styles/normal = SubResource("StyleBoxFlat_626nu")
+text = "After Earth destroyed , You are the last one ,lonley on 
+the space , At helious space ship ,the destroyed ship 
+made by humas and they left it from over 20 years 
+helious is the last chance to you to live 
+but...."
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Label2" type="Label" parent="."]
+visible = false
+layout_mode = 1
+anchors_preset = -1
+anchor_left = -0.024
+anchor_top = 0.048
+anchor_right = 1.011
+anchor_bottom = 1.051
+offset_left = -4.352
+offset_top = -5.104
+offset_right = -7.672
+offset_bottom = -5.04797
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_fonts/font = ExtResource("2_oxitl")
+theme_override_font_sizes/font_size = 50
+theme_override_styles/normal = SubResource("StyleBoxFlat_626nu")
+text = "Helious has been damaged and people on it become 
+unstable mosters ,Helious contain nuclear radiation 
+and toxic gas that make your health and mental health
+-UNSTABLE-
+
+"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Label3" type="Label" parent="."]
+visible = false
+layout_mode = 1
+anchors_preset = -1
+anchor_left = -0.018
+anchor_right = 1.0
+anchor_bottom = 0.961
+offset_left = 4.736
+offset_top = -5.0
+offset_bottom = 0.271973
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_fonts/font = ExtResource("2_oxitl")
+theme_override_font_sizes/font_size = 50
+theme_override_styles/normal = SubResource("StyleBoxFlat_626nu")
+text = "heloius is unstable too as its orbit is not true and its
+heart engine miss 2 parts to work correcly and make 
+its orbit become on the true way 
+Your goals is to ..."
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Label4" type="Label" parent="."]
+visible = false
+layout_mode = 1
+anchors_preset = -1
+anchor_left = -0.018
+anchor_right = 1.0
+anchor_bottom = 0.961
+offset_left = -44.264
+offset_top = 54.0
+offset_right = 81.0
+offset_bottom = 59.272
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_fonts/font = ExtResource("2_oxitl")
+theme_override_font_sizes/font_size = 50
+theme_override_styles/normal = SubResource("StyleBoxFlat_626nu")
+text = "Use your heal and mental heal wisely to be stable as 
+you can 
+kill unstable mosters in helious  
+And finally find the 2 heart enegine caps to fix helious 
+And avoid all UNSTABLE things that happen at helious  
+make your mental health always hight to avoid mental 
+unstable things
+-ENJOY-"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Label5" type="Label" parent="."]
+visible = false
+layout_mode = 1
+anchors_preset = -1
+anchor_left = 0.05
+anchor_right = 1.0
+anchor_bottom = 0.975
+offset_left = 0.399998
+offset_top = 4.0
+offset_right = -17.0
+offset_bottom = 0.200012
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_fonts/font = ExtResource("2_oxitl")
+theme_override_font_sizes/font_size = 50
+theme_override_styles/normal = SubResource("StyleBoxFlat_626nu")
+text = "-Gameplay buttons-
+press WSDA for movement 
+press R to heal your health
+press F to heal your menat health
+press E to use/pick
+press LEFT CLICK to shoot 
+press SHIFT to sprint 
+press ESC to menu "
+vertical_alignment = 1
+
+[node name="Label6" type="Label" parent="."]
+visible = false
+layout_mode = 1
+anchors_preset = -1
+anchor_left = -0.018
+anchor_right = 1.0
+anchor_bottom = 0.961
+offset_left = -0.264
+offset_top = 34.0
+offset_right = 125.0
+offset_bottom = 39.272
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_fonts/font = ExtResource("2_oxitl")
+theme_override_font_sizes/font_size = 50
+theme_override_styles/normal = SubResource("StyleBoxFlat_626nu")
+text = "use this to heal health (start with 7)
+
+use this to heal mental health (start with 7)
+
+find 2 of this bottel to fix helious heart 
+
+find room contain this machin when you have two 
+helious heart bootels  
+
+find the two rooms that contain 2 helious heart 
+bottels"
+horizontal_alignment = 1
+
+[node name="2dPickupsV6_2Spritesheet" type="Sprite2D" parent="Label6"]
+position = Vector2(101, 28)
+scale = Vector2(3, 3)
+texture = ExtResource("4_ufeqi")
+hframes = 3
+vframes = 3
+
+[node name="2dPickupsV6_2Spritesheet2" type="Sprite2D" parent="Label6"]
+position = Vector2(101, 144)
+scale = Vector2(3, 3)
+texture = ExtResource("4_ufeqi")
+hframes = 3
+vframes = 3
+frame = 1
+
+[node name="Icon5" type="Sprite2D" parent="Label6"]
+position = Vector2(101, 248)
+scale = Vector2(3, 3)
+texture = ExtResource("5_116r5")
+
+[node name="Part-0002" type="Sprite2D" parent="Label6"]
+position = Vector2(101, 398)
+texture = ExtResource("6_bv78h")
